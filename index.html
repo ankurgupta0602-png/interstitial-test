@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>GAM Interstitial Test</title>
+
+  <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
+
+  <script>
+    window.googletag = window.googletag || { cmd: [] };
+
+    googletag.cmd.push(function () {
+      googletag.defineOutOfPageSlot(
+        '/1059066/web_interstitial_1x1',
+        googletag.enums.OutOfPageFormat.INTERSTITIAL
+      ).addService(googletag.pubads());
+
+      googletag.enableServices();
+    });
+  </script>
+</head>
+
+<body>
+  <h2>Interstitial Test Page</h2>
+
+  <button onclick="showInterstitial()">Show Interstitial</button>
+
+  <script>
+    function showInterstitial() {
+      googletag.cmd.push(function () {
+        googletag.display();
+      });
+    }
+  </script>
+</body>
+</html>
