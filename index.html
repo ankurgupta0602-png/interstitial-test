@@ -2,7 +2,7 @@
 <html>
 <head>
   <meta charset="UTF-8">
-  <title>GAM Interstitial Test</title>
+  <title>Interstitial Test</title>
 
   <script async src="https://securepubads.g.doubleclick.net/tag/js/gpt.js"></script>
 
@@ -11,10 +11,11 @@
 
     googletag.cmd.push(function () {
       googletag.defineOutOfPageSlot(
-        '/1059066/web_interstitial_1x1',
+        '/1059066/rp_web/rp_web_hp_oop_test_1x1',
         googletag.enums.OutOfPageFormat.INTERSTITIAL
       ).addService(googletag.pubads());
 
+      googletag.pubads().enableSingleRequest();
       googletag.enableServices();
     });
   </script>
