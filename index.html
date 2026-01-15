@@ -17,12 +17,19 @@
     );
 
     if (interstitialSlot) {
-      interstitialSlot.addService(googletag.pubads());
+      interstitialSlot
+        .setTargeting('oop_type', 'interstitial')
+        .addService(googletag.pubads());
     }
 
-    googletag.pubads().enableSingleRequest();
     googletag.enableServices();
   });
+
+  function showInterstitial() {
+    googletag.cmd.push(function () {
+      googletag.display();
+    });
+  }
 </script>
 
 </head>
